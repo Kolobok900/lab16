@@ -1,0 +1,11 @@
+<h1>Создание работы</h1>
+<form method="post" action="{{ path('jobcreate') }}">
+<input type="text" name="name" required></input>
+<select name="user">
+    {% for user in users %}
+    <option value="{{user.id}}">{{user.username}}</option>
+    {% endfor %}
+</select>
+<input type="submit" value="Сохранить">
+</form>
+<a href='{{ path('app_job') }}'>таблица</a>

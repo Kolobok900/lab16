@@ -1,0 +1,18 @@
+<h1>Список всех работ</h1>
+<table>
+    <thead>
+        <tr>
+            <th>название</th>
+            <th>автор</th>
+        </tr>
+    </thead>
+<tbody>
+    {% for job in jobs %}
+    <tr>
+        <td>{{job.name}}</td>
+        <td>{{job.creator}}</td>
+    </tr>
+    {% endfor %}
+</tbody>
+</table>
+<a href="{{ path('jobformcreate') }}">Перейти на страницу создания работы</a>

@@ -1,0 +1,13 @@
+<h1>Регистрация</h1>
+<form method="post" action="{{ path('app_register') }}">
+<label>Имя</label>
+<input type="text" name="firstN" required></input>
+<label>Фамилия</label>
+<input type="text" name="lastN" required></input>
+<label>Логин</label>
+<input type="text" name="nickname" required></input>
+<label>Пароль</label>
+<input type="text" name="password" required></input>
+<input type="submit" value="Сохранить">
+</form>
+<a href="{{ path('app_login' )}}">Уже зарегистрирован? Войди!</a>
